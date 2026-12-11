@@ -7,8 +7,8 @@ Hear and visualize independent rhythmic cycles with tempo, subdivision, and acce
 ## What it does
 
 - Independent cycle lengths
-- Four-cycle synthesized playback
-- Event alignment visualization
+- Four-cycle synthesized playback scheduled on the Web Audio clock
+- Separate voice lanes and optional accents at shared onsets
 
 ## Requirements
 
@@ -22,7 +22,7 @@ npm test
 npm start
 ```
 
-Open http://127.0.0.1:8080 in a modern browser. TypeScript source compiles to `dist/` when running `npm test` or `npm run build`. Start audio with an explicit button click.
+Open http://127.0.0.1:8080 in a modern browser. Start audio with an explicit button click.
 
 ## Usage and examples
 
@@ -30,7 +30,7 @@ See [docs/usage.md](docs/usage.md) for a walkthrough and [docs/architecture.md](
 
 ## Boundaries
 
-Audio timing is subject to browser timer scheduling.
+Playback schedules both voices together on the audio clock. Shared onsets are marked in the graph and can be accented.
 
 ## Privacy
 
